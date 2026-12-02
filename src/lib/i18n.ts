@@ -1,0 +1,198 @@
+import type { SupportedLocale } from "@/types";
+
+export const translations = {
+  en: {
+    brandName: "TruthGuard AI",
+    tagline: "Don't Believe Everything You Read. Verify Before You Share.",
+    nav: {
+      home: "Home",
+      features: "Features",
+      howItWorks: "How It Works",
+      about: "About",
+      analyze: "Analyze News",
+      dashboard: "Dashboard",
+      admin: "Admin",
+      login: "Login",
+      signup: "Sign Up",
+      logout: "Logout",
+    },
+    hero: {
+      badge: "AI-Powered Fact Verification Platform",
+      heading: "Stop Misinformation. Start Verifying.",
+      description:
+        "An intelligent AI-powered platform that helps you analyze news, detect suspicious information, and discover reliable fact-checking evidence.",
+      analyzeBtn: "Analyze News",
+      exploreBtn: "Explore Features",
+    },
+    analyzer: {
+      title: "AI News Verification Studio",
+      subtitle:
+        "Paste news text, enter a headline, or provide an article URL for real-time AI classification, Gemini explanations, and external fact-checking.",
+      tabText: "Paste News Text",
+      tabHeadline: "Enter News Headline",
+      tabUrl: "Enter News URL",
+      headlineLabel: "News Headline (Optional)",
+      headlinePlaceholder: "e.g., Scientists discover breakthrough battery that charges in 3 seconds...",
+      textLabel: "News Article / Social Media Content",
+      textPlaceholder:
+        "Paste the full news article, WhatsApp forward, or social media post here (English, Hindi, or Hinglish)...",
+      urlLabel: "News Article URL",
+      urlPlaceholder: "https://example.com/news/article",
+      analyzeButton: "Analyze News",
+      analyzing: "Analyzing with AI Models...",
+      disclaimer:
+        "Model predictions and confidence scores reflect automated linguistic pattern analysis — not absolute proof of truth or falsehood. Always verify with primary sources.",
+      unsupportedLangWarning:
+        "Detected an unsupported language. TruthGuard AI currently supports English, Hindi, and Hinglish inputs best.",
+    },
+    results: {
+      originalText: "Original News Text",
+      prediction: "Predicted Classification",
+      confidence: "Model Confidence Score",
+      confidenceSub: "AI model confidence (not verified truth probability)",
+      riskIndicator: "Risk Indicator",
+      aiExplanation: "AI Explanation",
+      suspiciousClaims: "Suspicious Claims & Red Flags",
+      verificationSuggestions: "Verification Suggestions",
+      factCheckSources: "External Fact-Checking Evidence",
+      factCheckDistinction:
+        "Clearly separated from the AI model prediction above. Only verified external fact-check publishers are listed.",
+      noFactChecks: "No matching fact-checking evidence found.",
+      noFactChecksNote:
+        "Absence of external fact-check articles is not proof that a claim is fake or true.",
+      analysisDate: "Analysis Date",
+      analyzeAnother: "Analyze Another News",
+      downloadReport: "Download Report",
+      copyResult: "Copy Result",
+      reportNews: "Report This News",
+      saveReport: "Save Report",
+      savedReport: "Saved",
+    },
+    dashboard: {
+      title: "Verification Dashboard",
+      subtitle: "Track your news verification activity, saved reports, and credibility trends.",
+      totalAnalyzed: "Total News Analyzed",
+      likelyCredible: "Likely Credible News",
+      potentiallyFake: "Potentially Fake News",
+      unverified: "Unverified News",
+      recentAnalyses: "Recent Analyses",
+      analysisHistory: "Analysis History",
+      weeklyActivity: "Weekly Activity",
+      newsCategories: "News Categories",
+      savedReports: "Saved Reports",
+      profile: "User Profile",
+      notifications: "Notifications",
+      searchPlaceholder: "Search headlines or news text...",
+      allPredictions: "All Predictions",
+      sortNewest: "Newest First",
+      sortOldest: "Oldest First",
+      noHistory: "No analyses yet. Analyze your first news article to see insights here.",
+    },
+    chatbot: {
+      title: "TruthGuard AI Assistant",
+      subtitle: "Ask about fake news, fact-checking, or online safety",
+      placeholder: "Ask how to verify a source or spot misinformation...",
+      welcome:
+        "Hello! I'm TruthGuard Assistant. Ask me anything about spotting fake news, verifying sources, checking images/URLs, or staying safe from online misinformation.",
+    },
+  },
+  hi: {
+    brandName: "TruthGuard AI",
+    tagline: "जो कुछ भी पढ़ें उस पर तुरंत विश्वास न करें। साझा करने से पहले सत्यापित करें।",
+    nav: {
+      home: "होम",
+      features: "विशेषताएँ",
+      howItWorks: "कैसे काम करता है",
+      about: "हमारे बारे में",
+      analyze: "समाचार जाँचें",
+      dashboard: "डैशबोर्ड",
+      admin: "एडमिन",
+      login: "लॉगिन",
+      signup: "साइन अप",
+      logout: "लॉगआउट",
+    },
+    hero: {
+      badge: "एआई-आधारित तथ्य सत्यापन प्लेटफ़ॉर्म",
+      heading: "गलत जानकारी रोकें। सत्यापन शुरू करें।",
+      description:
+        "एक बुद्धिमान एआई प्लेटफ़ॉर्म जो आपको समाचारों का विश्लेषण करने, संदिग्ध जानकारी पहचानने और विश्वसनीय तथ्य-जाँच साक्ष्य खोजने में मदद करता है।",
+      analyzeBtn: "समाचार विश्लेषण करें",
+      exploreBtn: "विशेषताएँ देखें",
+    },
+    analyzer: {
+      title: "एआई समाचार सत्यापन स्टूडियो",
+      subtitle:
+        "एआई वर्गीकरण, जेमिनी व्याख्या और बाहरी तथ्य-जाँच के लिए समाचार टेक्स्ट पेस्ट करें, शीर्षक दर्ज करें या समाचार URL दें।",
+      tabText: "समाचार टेक्स्ट पेस्ट करें",
+      tabHeadline: "समाचार शीर्षक दर्ज करें",
+      tabUrl: "समाचार URL दर्ज करें",
+      headlineLabel: "समाचार शीर्षक (वैकल्पिक)",
+      headlinePlaceholder: "उदा., वैज्ञानिकों ने 3 सेकंड में चार्ज होने वाली बैटरी खोजी...",
+      textLabel: "समाचार लेख / सोशल मीडिया सामग्री",
+      textPlaceholder:
+        "यहाँ पूरा समाचार लेख, व्हाट्सऐप फॉरवर्ड या सोशल मीडिया पोस्ट पेस्ट करें (अंग्रेजी, हिंदी या हिंग्लिश)...",
+      urlLabel: "समाचार लेख URL",
+      urlPlaceholder: "https://example.com/news/article",
+      analyzeButton: "समाचार जाँचें",
+      analyzing: "एआई मॉडल से विश्लेषण जारी है...",
+      disclaimer:
+        "मॉडल के पूर्वानुमान और कॉन्फिडेंस स्कोर भाषाई पैटर्न विश्लेषण दर्शाते हैं — यह सत्य या असत्य होने का अंतिम प्रमाण नहीं है। कृपया प्राथमिक स्रोतों से अवश्य जाँचें।",
+      unsupportedLangWarning:
+        "असमर्थित भाषा का पता चला है। TruthGuard AI वर्तमान में अंग्रेजी, हिंदी और हिंग्लिश का सर्वोत्तम समर्थन करता है।",
+    },
+    results: {
+      originalText: "मूल समाचार पाठ",
+      prediction: "अनुमानित वर्गीकरण",
+      confidence: "मॉडल कॉन्फिडेंस स्कोर",
+      confidenceSub: "एआई मॉडल विश्वास स्तर (सत्यापित सत्य संभावना नहीं)",
+      riskIndicator: "जोखिम संकेतक",
+      aiExplanation: "एआई व्याख्या",
+      suspiciousClaims: "संदिग्ध दावे और चेतावनी संकेत",
+      verificationSuggestions: "सत्यापन सुझाव",
+      factCheckSources: "बाहरी तथ्य-जाँच स्रोत",
+      factCheckDistinction:
+        "यह ऊपर दिए गए एआई मॉडल पूर्वानुमान से अलग है। केवल वास्तविक तथ्य-जाँच प्रकाशक दिखाए जाते हैं।",
+      noFactChecks: "कोई मेल खाने वाला तथ्य-जाँच साक्ष्य नहीं मिला।",
+      noFactChecksNote:
+        "बाहरी तथ्य-जाँच लेख न मिलना इस बात का प्रमाण नहीं है कि समाचार झूठा या सच है।",
+      analysisDate: "विश्लेषण तिथि",
+      analyzeAnother: "दूसरा समाचार जाँचें",
+      downloadReport: "रिपोर्ट डाउनलोड करें",
+      copyResult: "परिणाम कॉपी करें",
+      reportNews: "इस समाचार की रिपोर्ट करें",
+      saveReport: "रिपोर्ट सहेजें",
+      savedReport: "सहेजा गया",
+    },
+    dashboard: {
+      title: "सत्यापन डैशबोर्ड",
+      subtitle: "अपनी समाचार जाँच गतिविधि, सहेजी गई रिपोर्ट और रुझान देखें।",
+      totalAnalyzed: "कुल जाँचे गए समाचार",
+      likelyCredible: "संभवतः विश्वसनीय",
+      potentiallyFake: "संभावित फर्जी समाचार",
+      unverified: "असत्यापित समाचार",
+      recentAnalyses: "हाल के विश्लेषण",
+      analysisHistory: "विश्लेषण इतिहास",
+      weeklyActivity: "साप्ताहिक गतिविधि",
+      newsCategories: "समाचार श्रेणियाँ",
+      savedReports: "सहेजी गई रिपोर्ट",
+      profile: "उपयोगकर्ता प्रोफ़ाइल",
+      notifications: "सूचनाएँ",
+      searchPlaceholder: "शीर्षक या समाचार खोजें...",
+      allPredictions: "सभी वर्गीकरण",
+      sortNewest: "नवीनतम पहले",
+      sortOldest: "पुरानी पहले",
+      noHistory: "अभी तक कोई विश्लेषण नहीं। शुरुआत करने के लिए कोई समाचार जाँचें।",
+    },
+    chatbot: {
+      title: "TruthGuard एआई सहायक",
+      subtitle: "फेक न्यूज़, फैक्ट-चेकिंग या ऑनलाइन सुरक्षा के बारे में पूछें",
+      placeholder: "किसी स्रोत को सत्यापित करने या अफवाह पहचानने के बारे में पूछें...",
+      welcome:
+        "नमस्ते! मैं TruthGuard सहायक हूँ। फेक न्यूज़ पहचानने, स्रोतों को सत्यापित करने या ऑनलाइन सुरक्षा के बारे में मुझसे कुछ भी पूछें।",
+    },
+  },
+} as const;
+
+export function getDictionary(locale: SupportedLocale) {
+  return translations[locale] ?? translations.en;
+}
